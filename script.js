@@ -13,7 +13,7 @@
 // ==========================================
 //  👇 PASTE YOUR FREE API KEY HERE
 // ==========================================
-const API_KEY = 'YOUR_API_KEY_HERE';
+const API_KEY = '50f7026056b7ba3d91ef7507d1068d52';
 // ==========================================
 
 const BASE_URL = 'https://api.openweathermap.org/data/2.5';
